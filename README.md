@@ -1,6 +1,6 @@
 # Video Service Experiment Design
 
-[Русская версия](README_RU.md) · [**Open notebook**](video_service_experiment_design_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](video_service_experiment_design_RU.ipynb) · [English notebook overview](video_service_experiment_design_EN.ipynb)
 
 ## Business objective
 
