@@ -40,4 +40,4 @@ The run does not provide evidence that the new algorithm improved engagement. A 
 
 ## Project materials
 
-- [Analysis notebook](video_service_experiment_design_EN.ipynb)
+- [English notebook overview](video_service_experiment_design_EN.ipynb)
